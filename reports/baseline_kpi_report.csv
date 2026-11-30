@@ -1,0 +1,15 @@
+Category,Metric,Value
+Appointments,Total Appointments,2000.0
+Appointments,No Show Appointments,324.0
+Appointments,No Show Rate (%),16.2
+Appointments,Average Waiting Time (mins),35.23
+Appointments,Average Consultation Time (mins),21.23
+Patient Satisfaction,Survey Responses,600.0
+Patient Satisfaction,Average Satisfaction,3.04
+Patient Satisfaction,Would Recommend (%),58.5
+Patient Satisfaction,Missing Feedback Comments,163.0
+Resource Utilisation,Total Resource Records,400.0
+Resource Utilisation,Anomalous Records,336.0
+Resource Utilisation,Records Without Flagged Anomalies,64.0
+Resource Utilisation,Average Bed Utilisation (%),52.11
+Resource Utilisation,Average ICU Utilisation (%),48.77

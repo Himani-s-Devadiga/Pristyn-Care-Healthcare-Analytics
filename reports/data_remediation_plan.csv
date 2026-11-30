@@ -1,0 +1,5 @@
+Issue,Affected Records,Recommended Action
+Occupied beds exceed total beds,175,Verify bed capacity and occupancy with source records.
+ICU occupancy exceeds ICU capacity,175,Verify ICU bed counts and occupancy.
+Completed surgeries exceed scheduled surgeries,182,"Check scheduling, completion counts and reporting periods."
+Missing patient feedback comments,163,Retain as missing; investigate survey collection completeness.

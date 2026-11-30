@@ -1,0 +1,4 @@
+Dataset,Total Records,Missing Values,Duplicate Rows,Observations
+Appointments,2000,0,0,No major issues detected
+Patient Satisfaction,600,163,0,163 missing feedback comments
+Resource Utilisation,400,0,0,Capacity and surgery inconsistencies

@@ -1,0 +1,5 @@
+department,total_appointments,no_shows,average_wait_mins,average_consultation_mins,no_show_rate_pct
+Emergency,539,97,35.17,20.77,18.0
+OPD,461,68,35.11,21.32,14.75
+Specialist Clinic,469,73,35.7,21.42,15.57
+Wellness Center,531,86,34.99,21.47,16.2
