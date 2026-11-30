@@ -1,0 +1,33 @@
+insurance_type,specialty,total_appointments,no_shows,no_show_rate_pct
+Corporate,Cardiology,70,5,7.14
+Corporate,Dermatology,70,16,22.86
+Corporate,ENT,50,10,20.0
+Corporate,General Medicine,67,19,28.36
+Corporate,Gynecology,64,4,6.25
+Corporate,Ophthalmology,68,8,11.76
+Corporate,Orthopedics,55,7,12.73
+Corporate,Pediatrics,54,8,14.81
+Government,Cardiology,62,5,8.06
+Government,Dermatology,59,13,22.03
+Government,ENT,65,9,13.85
+Government,General Medicine,68,15,22.06
+Government,Gynecology,63,6,9.52
+Government,Ophthalmology,70,16,22.86
+Government,Orthopedics,66,8,12.12
+Government,Pediatrics,58,9,15.52
+Private,Cardiology,60,9,15.0
+Private,Dermatology,61,12,19.67
+Private,ENT,72,11,15.28
+Private,General Medicine,46,7,15.22
+Private,Gynecology,56,6,10.71
+Private,Ophthalmology,74,15,20.27
+Private,Orthopedics,57,6,10.53
+Private,Pediatrics,57,10,17.54
+Self-pay,Cardiology,61,5,8.2
+Self-pay,Dermatology,69,12,17.39
+Self-pay,ENT,67,15,22.39
+Self-pay,General Medicine,59,13,22.03
+Self-pay,Gynecology,59,7,11.86
+Self-pay,Ophthalmology,69,17,24.64
+Self-pay,Orthopedics,68,10,14.71
+Self-pay,Pediatrics,56,11,19.64

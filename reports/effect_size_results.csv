@@ -1,0 +1,5 @@
+Variable,Chi_square,P_value,Cramers_V
+department,2.1338,0.5451,0.0327
+specialty,32.6104,3.1e-05,0.1277
+insurance_type,1.1832,0.757036,0.0243
+patient_age_group,7.449,0.113981,0.061

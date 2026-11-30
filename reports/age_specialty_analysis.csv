@@ -1,0 +1,41 @@
+patient_age_group,specialty,total_appointments,no_shows,no_show_rate_pct
+0-18,Cardiology,52,6,11.54
+0-18,Dermatology,63,15,23.81
+0-18,ENT,42,8,19.05
+0-18,General Medicine,61,13,21.31
+0-18,Gynecology,57,5,8.77
+0-18,Ophthalmology,54,13,24.07
+0-18,Orthopedics,48,12,25.0
+0-18,Pediatrics,51,10,19.61
+19-35,Cardiology,44,7,15.91
+19-35,Dermatology,58,10,17.24
+19-35,ENT,40,7,17.5
+19-35,General Medicine,43,13,30.23
+19-35,Gynecology,46,6,13.04
+19-35,Ophthalmology,59,12,20.34
+19-35,Orthopedics,42,6,14.29
+19-35,Pediatrics,47,8,17.02
+36-50,Cardiology,50,4,8.0
+36-50,Dermatology,59,14,23.73
+36-50,ENT,64,11,17.19
+36-50,General Medicine,35,8,22.86
+36-50,Gynecology,46,4,8.7
+36-50,Ophthalmology,58,8,13.79
+36-50,Orthopedics,50,3,6.0
+36-50,Pediatrics,46,7,15.22
+51-65,Cardiology,57,2,3.51
+51-65,Dermatology,36,4,11.11
+51-65,ENT,53,11,20.75
+51-65,General Medicine,52,7,13.46
+51-65,Gynecology,49,5,10.2
+51-65,Ophthalmology,63,10,15.87
+51-65,Orthopedics,48,5,10.42
+51-65,Pediatrics,43,9,20.93
+65+,Cardiology,50,5,10.0
+65+,Dermatology,43,10,23.26
+65+,ENT,55,8,14.55
+65+,General Medicine,49,13,26.53
+65+,Gynecology,44,3,6.82
+65+,Ophthalmology,47,13,27.66
+65+,Orthopedics,58,5,8.62
+65+,Pediatrics,38,4,10.53

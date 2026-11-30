@@ -1,0 +1,22 @@
+segment_type,segment,total_appointments,no_show_appointments,no_show_rate_pct
+department,Emergency,539,97,18.0
+department,OPD,461,68,14.75
+department,Specialist Clinic,469,73,15.57
+department,Wellness Center,531,86,16.2
+specialty,Cardiology,253,24,9.49
+specialty,Dermatology,259,53,20.46
+specialty,ENT,254,45,17.72
+specialty,General Medicine,240,54,22.5
+specialty,Gynecology,242,23,9.5
+specialty,Ophthalmology,281,56,19.93
+specialty,Orthopedics,246,31,12.6
+specialty,Pediatrics,225,38,16.89
+insurance_type,Corporate,498,77,15.46
+insurance_type,Government,511,81,15.85
+insurance_type,Private,483,76,15.73
+insurance_type,Self-pay,508,90,17.72
+patient_age_group,0-18,428,82,19.16
+patient_age_group,19-35,379,69,18.21
+patient_age_group,36-50,408,59,14.46
+patient_age_group,51-65,401,53,13.22
+patient_age_group,65+,384,61,15.89

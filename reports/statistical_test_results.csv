@@ -1,0 +1,5 @@
+Variable,Chi_square,Degrees_of_freedom,P_value,Significant_at_0.05
+department,2.1338,3,0.5451,False
+specialty,32.6104,7,3.1e-05,True
+insurance_type,1.1832,3,0.757036,False
+patient_age_group,7.449,4,0.113981,False
